@@ -1,0 +1,7 @@
+Rasengan;Inflige 30 degats directs;30;1;Offensive
+Chidori;Inflige 35 degats directs;35;1;Offensive
+Bunshin;Crée 2 clones (+10 agilite);10;2;Buff
+Soin_Ninja;Soigne 40 PV;40;1;Defensive
+Substitution;Esquive la prochaine attaque;0;1;Defensive
+Chakra_Boost;Augmente l'attaque de 15;15;3;Buff
+Katon_Feu;Inflige 25 degats de feu;25;1;Offensive
